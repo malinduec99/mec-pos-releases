@@ -1,8 +1,8 @@
 {
-    "version": "3.40.89",
-    "zip_version": "3.40.89",
-    "zip_url": "https://github.com/malinduec99/mec-pos-releases/releases/download/v3.40.89/MEC_POS_Update.zip",
-    "zip_size": 108631976,
+    "version": "3.40.90",
+    "zip_version": "3.40.90",
+    "zip_url": "https://github.com/malinduec99/mec-pos-releases/releases/download/v3.40.90/MEC_POS_Update.zip",
+    "zip_size": 108633840,
     "setup_version": "3.40.89",
     "setup_url": "https://github.com/malinduec99/mec-pos-releases/releases/download/v3.40.89/MEC_POS_Setup.exe",
     "setup_size": 133413627,
@@ -12,7 +12,7 @@
     "portable_version": "3.40.89",
     "portable_url": "https://github.com/malinduec99/mec-pos-releases/releases/download/v3.40.60/MEC_POS_Portable.exe",
     "portable_size": 154904725,
-    "download_url": "https://github.com/malinduec99/mec-pos-releases/releases/download/v3.40.89/MEC_POS_Update.zip",
+    "download_url": "https://github.com/malinduec99/mec-pos-releases/releases/download/v3.40.90/MEC_POS_Update.zip",
     "releaseNotes": "MEC POS v3.40.62: POS catalog image scope fix, fast billing split payment confirmation guard (default NO focus), and automated daily backup restricted to Admin/CEO terminal with 30-day retention.",
     "release_notes": "MEC POS v3.40.62: POS catalog image scope fix, fast billing split payment confirmation guard (default NO focus), and automated daily backup restricted to Admin/CEO terminal with 30-day retention."
 }
