@@ -1,8 +1,8 @@
 {
-    "version": "1.0.54",
-    "versionCode": 56,
-    "version_name": "1.0.54",
-    "version_code": 56,
+    "version": "1.0.55",
+    "versionCode": 57,
+    "version_name": "1.0.55",
+    "version_code": 57,
     "minVersion": "1.0.0",
     "minVersionCode": 1,
     "min_supported_version_code": 1,
@@ -11,10 +11,10 @@
     "apk_url": "https://github.com/malinduec99/mec-pos-releases/releases/download/v3.40.93/mecpos_zenith_merchant.apk",
     "apk_size": 90790800,
     "apk_size_mb": "86.6 MB",
-    "releaseNotes": "v1.0.54: Background-isolate encrypted vault (zero ANR freeze), clean invoice SMS links, and atomic stock deduction.",
-    "release_notes": "v1.0.54: Background-isolate encrypted vault (zero ANR freeze), clean invoice SMS links, and atomic stock deduction.",
-    "releaseDate": "2026-12-08",
-    "updated_at": "2026-12-08T04:15:01.743Z",
-    "forceUpdate": false,
-    "is_critical": false
+    "releaseNotes": "v1.0.55: Instant 0ms Bill Completed slip popup, WhatsApp & SMS receipt sharing, and Forgot Password reset.",
+    "release_notes": "v1.0.55: Instant 0ms Bill Completed slip popup, WhatsApp & SMS receipt sharing, and Forgot Password reset.",
+    "releaseDate": "2026-12-09",
+    "updated_at": "2026-12-09T18:33:00.000Z",
+    "forceUpdate": true,
+    "is_critical": true
 }
